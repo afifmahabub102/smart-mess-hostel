@@ -42,3 +42,6 @@ Currently in the requirements phase. The Software Requirements Specification (SR
 ## Repository Structure
 
 - `docs/` : SRS, interview summaries and screenshots
+
+
+
