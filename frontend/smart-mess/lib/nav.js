@@ -14,6 +14,7 @@ export const NAV = {
     ["#", "Daily"],
     ["dashboard", "Dashboard"],
     ["meal-sheet", "Meal sheet"],
+    ["meal", "My meals"],
     ["bazar", "Bazar entry"],
     ["expenses", "Expenses"],
     ["inventory", "Inventory"],

@@ -1,7 +1,9 @@
 require("dotenv").config();
+const http = require("http");
 const express = require("express");
 const cors = require("cors");
 const pool = require("./db");
+const { initSocket } = require("./socket");
 
 const app = express();
 app.use(cors({ origin: process.env.CLIENT_URL || "http://localhost:3000" }));
@@ -27,4 +29,8 @@ app.use((err, req, res, next) => {
 });
 
 const PORT = process.env.PORT || 5000;
-app.listen(PORT, () => console.log(`API running on http://localhost:${PORT}`));
+const server = http.createServer(app);
+app.set("io", initSocket(server));
+server.listen(PORT, () =>
+  console.log(`API running on http://localhost:${PORT}`),
+);
