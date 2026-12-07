@@ -4,15 +4,16 @@ const API = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000/api";
 
 export async function api(path, { method = "GET", body } = {}) {
   const token = getToken();
+  const isForm = typeof FormData !== "undefined" && body instanceof FormData;
+  const headers = { ...(token ? { Authorization: `Bearer ${token}` } : {}) };
+  if (body && !isForm) headers["Content-Type"] = "application/json";
+
   let res;
   try {
     res = await fetch(`${API}${path}`, {
       method,
-      headers: {
-        "Content-Type": "application/json",
-        ...(token ? { Authorization: `Bearer ${token}` } : {}),
-      },
-      body: body ? JSON.stringify(body) : undefined,
+      headers,
+      body: body ? (isForm ? body : JSON.stringify(body)) : undefined,
     });
   } catch {
     throw new Error("Cannot reach the server. Is the backend running?");
@@ -24,4 +25,19 @@ export async function api(path, { method = "GET", body } = {}) {
     throw err;
   }
   return data;
+}
+
+// Receipt-er file (chhobi ba PDF) token diye anar jonno
+export async function apiBlob(path) {
+  const token = getToken();
+  let res;
+  try {
+    res = await fetch(`${API}${path}`, {
+      headers: token ? { Authorization: `Bearer ${token}` } : {},
+    });
+  } catch {
+    throw new Error("Cannot reach the server. Is the backend running?");
+  }
+  if (!res.ok) throw new Error("Could not load the receipt");
+  return res.blob();
 }
