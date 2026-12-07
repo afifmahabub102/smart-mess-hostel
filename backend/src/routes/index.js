@@ -6,6 +6,7 @@ router.use("/tenants", require("./tenants"));
 router.use("/admin", require("./admin"));
 router.use('/meals', require('./meals'));
 router.use('/receipts', require('./receipts'));
-router.use('/expenses', require('./expenses'));
+router.use('/bazar', require('./bazar'));
+
 
 module.exports = router;
