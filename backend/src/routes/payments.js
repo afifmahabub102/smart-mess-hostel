@@ -5,6 +5,7 @@ const {
   requireTenant,
   requireRole,
 } = require("../middleware/auth");
+const { allocateConfirmedPayment } = require("../utils/hisab");
 
 const router = express.Router();
 router.use(
@@ -12,6 +13,24 @@ router.use(
   requireTenant,
   requireRole("member", "manager"),
 );
+
+async function applyConfirmedPayment(conn, hisabId, userId, amount) {
+  const [members] = await conn.query(
+    `SELECT user_id AS userId, paid, balance
+     FROM hisab_members
+     WHERE hisab_id = ?
+     ORDER BY user_id FOR UPDATE`,
+    [hisabId],
+  );
+  allocateConfirmedPayment(members, userId, amount);
+  for (const member of members) {
+    await conn.query(
+      `UPDATE hisab_members SET paid = ?, balance = ?
+       WHERE hisab_id = ? AND user_id = ?`,
+      [member.paid, member.balance, hisabId, member.userId],
+    );
+  }
+}
 
 router.get("/", async (req, res) => {
   const hisabId = Number(req.query.hisabId);
@@ -125,14 +144,8 @@ router.post("/", async (req, res) => {
         req.user.userId,
       ],
     );
-    if (status === "confirmed") {
-      await conn.query(
-        `UPDATE hisab_members
-         SET paid = paid + ?, balance = balance - ?
-         WHERE hisab_id = ? AND user_id = ?`,
-        [amount, amount, hisabId, userId],
-      );
-    }
+    if (status === "confirmed")
+      await applyConfirmedPayment(conn, hisabId, userId, amount);
     await conn.query(
       `INSERT INTO audit_logs
        (tenant_id, user_id, action, entity_type, entity_id, details)
@@ -207,14 +220,13 @@ router.patch(
         status,
         id,
       ]);
-      if (status === "confirmed") {
-        await conn.query(
-          `UPDATE hisab_members
-           SET paid = paid + ?, balance = balance - ?
-           WHERE hisab_id = ? AND user_id = ?`,
-          [payment.amount, payment.amount, payment.hisabId, payment.userId],
+      if (status === "confirmed")
+        await applyConfirmedPayment(
+          conn,
+          payment.hisabId,
+          payment.userId,
+          payment.amount,
         );
-      }
       await conn.query(
         `INSERT INTO audit_logs
          (tenant_id, user_id, action, entity_type, entity_id, details)
