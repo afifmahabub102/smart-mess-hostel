@@ -63,7 +63,9 @@ async function loadCalculation(conn, tenantId, range, hisabId) {
     );
     [payments] = await conn.query(
       `SELECT user_id AS userId, amount
-       FROM payments WHERE hisab_id = ? AND status = 'confirmed'`,
+       FROM payments
+       WHERE hisab_id = ? AND status = 'confirmed'
+       ORDER BY created_at, id`,
       [hisabId],
     );
   }

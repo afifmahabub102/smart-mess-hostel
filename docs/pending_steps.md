@@ -11,7 +11,7 @@
        5 Meal on/off                                    Completed        Riya
        6 Bazar, expenses & receipt upload               Completed        Riya
        7 Monthly হিসাব & payment record                 Code complete; DB migration and verification pending   Ayshi
-       8 Settlement                                     Pending          Ayshi
+       8 Settlement                                     Pending          nowrin
        9 Dispute & audit log                            Pending          Riya
       10 Inventory & bazar planner                      Pending          Nowrin
       11 Members, notification & hostel module          Pending          Nowrin
@@ -25,8 +25,12 @@
   and finalize a past month after pending payments are resolved.
 - Meal rate is the monthly bazar and expense total divided by meal count.
   Bazar buyers and expense creators receive contribution credit. Confirmed
-  payments reduce the member balance; member-submitted payments stay pending
-  until a manager confirms or marks them failed.
+  payments are allocated proportionally to members with credits, keeping total
+  member balances at zero; a payment cannot exceed the payer's remaining due.
+  Member-submitted payments stay pending until a manager confirms or marks
+  them failed.
+- Refreshing an open hisab replays confirmed payments. A previously confirmed
+  payment above the payer's due must be reviewed before that hisab can refresh.
 - The membership schema has no removal date. For a removed member, only
   explicitly saved meal rows can be counted; default meals cannot be reliably
   reconstructed for their removed period.
