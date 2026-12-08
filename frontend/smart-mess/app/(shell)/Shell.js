@@ -2,21 +2,16 @@
 import Link from "next/link";
 import { useEffect, useSyncExternalStore } from "react";
 import { usePathname, useRouter } from "next/navigation";
-import { clearAuth, getMess, getToken, getUser } from "../../lib/auth";
+import { authSnapshot, clearAuth, getMess, getToken, getUser, subscribeAuth } from '../../lib/auth';
 import { NAV, ROLE_LABEL, titleFor } from "../../lib/nav";
-
-const noop = () => () => {};
 
 export default function Shell({ children }) {
   const router = useRouter();
   const pathname = usePathname();
 
-  // false server-e, true browser-e (localStorage shudhu browser-e ache)
-  const ready = useSyncExternalStore(
-    noop,
-    () => true,
-    () => false,
-  );
+  // Login ba mess bodlale shell nijei notun kore render hobe
+  const snap = useSyncExternalStore(subscribeAuth, authSnapshot, () => null);
+  const ready = snap !== null;
 
   const user = ready ? getUser() : null;
   const mess = ready ? getMess() : null;
@@ -43,7 +38,8 @@ export default function Shell({ children }) {
 
   function logout() {
     clearAuth();
-    router.replace("/login");
+    // eslint-disable-next-line @next/next/no-location-assign-relative-destination -- full reload clears the stale shell state
+    window.location.assign('/login');
   }
 
   return (
@@ -66,11 +62,10 @@ export default function Shell({ children }) {
               <Link
                 key={slug}
                 href={`/${slug}`}
-                className={`block rounded-lg px-2.5 py-2 text-sm ${
-                  pathname === `/${slug}`
+                className={`block rounded-lg px-2.5 py-2 text-sm ${pathname === `/${slug}`
                     ? "bg-teal-100 font-semibold text-teal-800"
                     : "hover:bg-slate-100"
-                }`}
+                  }`}
               >
                 {label}
               </Link>

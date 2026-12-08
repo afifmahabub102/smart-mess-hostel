@@ -40,7 +40,7 @@ export default function LoginPage() {
         });
       }
       saveLogin(data);
-      router.push(data.user.isSuperAdmin ? "/admin-overview" : "/mess");
+      window.location.assign(data.user.isSuperAdmin ? '/admin-overview' : '/mess');
     } catch (err) {
       setError(err.message);
     } finally {
@@ -49,10 +49,9 @@ export default function LoginPage() {
   }
 
   const tab = (m) =>
-    `flex-1 rounded-lg py-2.5 text-sm font-semibold ${
-      mode === m
-        ? "bg-teal-700 text-white"
-        : "border border-teal-700 text-teal-700"
+    `flex-1 rounded-lg py-2.5 text-sm font-semibold ${mode === m
+      ? "bg-teal-700 text-white"
+      : "border border-teal-700 text-teal-700"
     }`;
 
   return (
