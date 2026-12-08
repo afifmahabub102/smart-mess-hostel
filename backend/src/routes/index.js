@@ -10,6 +10,7 @@ router.use('/bazar', require('./bazar'));
 router.use('/expenses', require('./expenses'));
 router.use("/monthly-hisab", require("./monthly-hisab"));
 router.use("/payments", require("./payments"));
+router.use("/settlements", require("./settlements"));
 
 
 module.exports = router;

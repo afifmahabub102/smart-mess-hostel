@@ -5,6 +5,7 @@ export const NAV = {
     ["meal", "Meal on/off"],
     ["hisab", "My hisab"],
     ["payments", "Payments"],
+    ["settlement", "Settlement"],
     ["disputes", "Disputes"],
     ["seat", "My seat & rent"],
     ["notifications", "Notifications"],
