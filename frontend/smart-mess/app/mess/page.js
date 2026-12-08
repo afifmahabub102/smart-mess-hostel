@@ -60,7 +60,7 @@ export default function MessPage() {
         method: "POST",
       });
       saveMess(data);
-      router.push(HOME[data.role]);
+      window.location.assign(HOME[data.role]);
     } catch (e) {
       setError(e.message);
     }
