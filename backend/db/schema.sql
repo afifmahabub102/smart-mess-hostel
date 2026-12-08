@@ -126,6 +126,7 @@ CREATE TABLE hisab_members (
 CREATE TABLE payments (
     id INT AUTO_INCREMENT PRIMARY KEY,
     tenant_id INT NOT NULL,
+    hisab_id INT NULL,
     user_id INT NOT NULL,
     amount DECIMAL(10, 2) NOT NULL,
     method ENUM('cash', 'bkash', 'nagad') NOT NULL,
@@ -138,6 +139,7 @@ CREATE TABLE payments (
     recorded_by INT,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     FOREIGN KEY (tenant_id) REFERENCES tenants (id),
+    FOREIGN KEY (hisab_id) REFERENCES monthly_hisab (id),
     FOREIGN KEY (user_id) REFERENCES users (id),
     FOREIGN KEY (recorded_by) REFERENCES users (id)
 ) ENGINE = InnoDB;

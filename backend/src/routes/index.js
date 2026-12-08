@@ -8,6 +8,8 @@ router.use('/meals', require('./meals'));
 router.use('/receipts', require('./receipts'));
 router.use('/bazar', require('./bazar'));
 router.use('/expenses', require('./expenses'));
+router.use("/monthly-hisab", require("./monthly-hisab"));
+router.use("/payments", require("./payments"));
 
 
 module.exports = router;
