@@ -10,8 +10,8 @@
        4 Frontend shell                                 Completed        Ayshi
        5 Meal on/off                                    Completed        Riya
        6 Bazar, expenses & receipt upload               Completed        Riya
-       7 Monthly হিসাব & payment record                 Code complete; DB migration and verification pending   Ayshi
-       8 Settlement                                     Pending          nowrin
+       7 Monthly হিসাব & payment record                 Completed        Ayshi
+       8 Settlement                                     Completed        nowrin
        9 Dispute & audit log                            Pending          Riya
       10 Inventory & bazar planner                      Pending          Nowrin
       11 Members, notification & hostel module          Pending          Nowrin
@@ -19,8 +19,10 @@
 
 **Step 7 implementation notes:**
 
-- Apply `backend/db/migrations/003_monthly_hisab_payments.sql` once. Do not
-  re-import `002_receipts.sql`.
+- `003_monthly_hisab_payments.sql` was applied and verified locally, including
+  the `payments.hisab_id` foreign key to `monthly_hisab.id`.
+
+- Do not re-import `002_receipts.sql` or the already-applied `003` migration.
 - Managers can generate/refresh an open monthly hisab, review member balances,
   and finalize a past month after pending payments are resolved.
 - Meal rate is the monthly bazar and expense total divided by meal count.
@@ -38,8 +40,15 @@
 - Bazar entries and expenses for a finalized month are also locked against
   creation and deletion.
 
-**Next planned step:** Apply the Step 7 migration and verify it locally; then
-continue to Step 8 --- Settlement.
+**Step 8 implementation notes:**
+
+- Active members can view all transfers for a finalized hisab in read-only mode.
+  Managers can generate deterministic transfers and mark them paid; these
+  actions are audit logged.
+- The settlement screen is available from member and manager navigation.
+  Settlement generation is idempotent when transfer rows already exist.
+
+**Next planned step:** Step 9 --- Dispute & audit log.
 
 ------------------------------------------------------------------------
 
