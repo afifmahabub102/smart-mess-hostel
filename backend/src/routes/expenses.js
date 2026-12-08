@@ -8,6 +8,7 @@ const {
 const { receiptUpload, saveReceipt } = require("../utils/receipts");
 const { todayDhaka, isValidDate } = require("../utils/time");
 const { monthRange } = require("../utils/month");
+const { lockEditableMonth } = require("../utils/accounting");
 
 const router = express.Router();
 router.use(authenticate, requireTenant);
@@ -62,6 +63,7 @@ router.post("/", requireRole("manager"), receiptUpload, async (req, res) => {
   const conn = await pool.getConnection();
   try {
     await conn.beginTransaction();
+    await lockEditableMonth(conn, tenantId, date);
     const receiptId = await saveReceipt(conn, {
       tenantId,
       userId,
@@ -88,6 +90,7 @@ router.post("/", requireRole("manager"), receiptUpload, async (req, res) => {
       .json({ id: r.insertId, date, category, amount: value, receiptId });
   } catch (err) {
     await conn.rollback();
+    if (err.status) return res.status(err.status).json({ error: err.message });
     throw err;
   } finally {
     conn.release();
@@ -100,16 +103,21 @@ router.delete("/:id", requireRole("manager"), async (req, res) => {
   if (!Number.isInteger(id))
     return res.status(400).json({ error: "Invalid id" });
 
-  const [rows] = await pool.query(
-    `SELECT DATE_FORMAT(expense_date, '%Y-%m-%d') AS date, category, amount, receipt_id
-     FROM expenses WHERE id = ? AND tenant_id = ?`,
-    [id, tenantId],
-  );
-  if (!rows.length) return res.status(404).json({ error: "Expense not found" });
-
   const conn = await pool.getConnection();
   try {
     await conn.beginTransaction();
+    const [rows] = await conn.query(
+      `SELECT DATE_FORMAT(expense_date, '%Y-%m-%d') AS date,
+              category, amount, receipt_id
+       FROM expenses WHERE id = ? AND tenant_id = ? FOR UPDATE`,
+      [id, tenantId],
+    );
+    if (!rows.length) {
+      const error = new Error("Expense not found");
+      error.status = 404;
+      throw error;
+    }
+    await lockEditableMonth(conn, tenantId, rows[0].date);
     await conn.query("DELETE FROM expenses WHERE id = ? AND tenant_id = ?", [
       id,
       tenantId,
@@ -138,6 +146,7 @@ router.delete("/:id", requireRole("manager"), async (req, res) => {
     res.json({ id, deleted: true });
   } catch (err) {
     await conn.rollback();
+    if (err.status) return res.status(err.status).json({ error: err.message });
     throw err;
   } finally {
     conn.release();

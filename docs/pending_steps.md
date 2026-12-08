@@ -10,14 +10,32 @@
        4 Frontend shell                                 Completed        Ayshi
        5 Meal on/off                                    Completed        Riya
        6 Bazar, expenses & receipt upload               Completed        Riya
-       7 Monthly হিসাব & payment record                 Pending / Next   Ayshi
+       7 Monthly হিসাব & payment record                 Code complete; DB migration and verification pending   Ayshi
        8 Settlement                                     Pending          Ayshi
        9 Dispute & audit log                            Pending          Riya
       10 Inventory & bazar planner                      Pending          Nowrin
       11 Members, notification & hostel module          Pending          Nowrin
       12 Payment integration, PDF, PWA & release work   Pending          Afif
 
-**Next planned step:** Step 7 --- Monthly হিসাব and payment records.
+**Step 7 implementation notes:**
+
+- Apply `backend/db/migrations/003_monthly_hisab_payments.sql` once. Do not
+  re-import `002_receipts.sql`.
+- Managers can generate/refresh an open monthly hisab, review member balances,
+  and finalize a past month after pending payments are resolved.
+- Meal rate is the monthly bazar and expense total divided by meal count.
+  Bazar buyers and expense creators receive contribution credit. Confirmed
+  payments reduce the member balance; member-submitted payments stay pending
+  until a manager confirms or marks them failed.
+- The membership schema has no removal date. For a removed member, only
+  explicitly saved meal rows can be counted; default meals cannot be reliably
+  reconstructed for their removed period.
+- Finalized hisabs and their payments are locked. Settlement remains Step 8.
+- Bazar entries and expenses for a finalized month are also locked against
+  creation and deletion.
+
+**Next planned step:** Apply the Step 7 migration and verify it locally; then
+continue to Step 8 --- Settlement.
 
 ------------------------------------------------------------------------
 
