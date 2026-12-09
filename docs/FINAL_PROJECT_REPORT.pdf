@@ -1,0 +1,539 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R] /Count 10 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 2333 >>
+stream
+1 1 1 rg 0 0 595 842 re f
+0.055 0.12 0.22 rg 0 512 595 330 re f
+0.02 0.55 0.53 rg 0 512 12 330 re f
+0.09 0.19 0.32 rg 48 769 126 25 re f
+BT /F2 8.5 Tf 1 1 1 rg 1 0 0 1 59.0 777.0 Tm (FINAL PROJECT REPORT) Tj ET
+BT /F2 30 Tf 1 1 1 rg 1 0 0 1 48.0 719.0 Tm (SMART MESS &) Tj ET
+BT /F2 30 Tf 1 1 1 rg 1 0 0 1 48.0 680.0 Tm (HOSTEL SYSTEM) Tj ET
+BT /F1 14 Tf 0.81 0.88 0.93 rg 1 0 0 1 49.0 644.0 Tm (Final Project Report) Tj ET
+0.26 0.36 0.47 RG 1 w 48 612 m 547 612 l S
+BT /F1 10 Tf 1 1 1 rg 1 0 0 1 48.0 581.0 Tm (Prepared for academic project presentation and review) Tj ET
+BT /F1 9 Tf 0.81 0.88 0.93 rg 1 0 0 1 48.0 557.0 Tm (Production deployment: Vercel  |  Render  |  TiDB Cloud) Tj ET
+BT /F2 9 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 466.0 Tm (REPORT DETAILS) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 443.0 Tm (Prepared: 09 December 2026) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 424.0 Tm (Production deployment: Frontend on Vercel | Backend on Render | Database on TiDB Cloud) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 405.0 Tm (Project status: Steps 1-11 are documented as complete. Step 12 remains in progress while) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 390.0 Tm (credential-backed payment checks and release verification are pending.) Tj ET
+BT /F2 9 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 277.0 Tm (PROJECT TEAM) Tj ET
+0.85 0.89 0.92 RG 0.8 w 48 265 m 547 265 l S
+BT /F2 10 Tf 0.055 0.12 0.22 rg 1 0 0 1 48.0 238.0 Tm (Riya Rani Dhar) Tj ET
+BT /F1 8 Tf 0.38 0.44 0.51 rg 1 0 0 1 48.0 223.0 Tm (Team member 1) Tj ET
+BT /F2 10 Tf 0.055 0.12 0.22 rg 1 0 0 1 305.0 238.0 Tm (Ayshi Dhali Moon) Tj ET
+BT /F1 8 Tf 0.38 0.44 0.51 rg 1 0 0 1 305.0 223.0 Tm (Team member 2) Tj ET
+BT /F2 10 Tf 0.055 0.12 0.22 rg 1 0 0 1 48.0 200.0 Tm (Afif Mahabub) Tj ET
+BT /F1 8 Tf 0.38 0.44 0.51 rg 1 0 0 1 48.0 185.0 Tm (Team member 3) Tj ET
+BT /F2 10 Tf 0.055 0.12 0.22 rg 1 0 0 1 305.0 200.0 Tm (Nowrin Ibrahim Shaina) Tj ET
+BT /F1 8 Tf 0.38 0.44 0.51 rg 1 0 0 1 305.0 185.0 Tm (Team member 4) Tj ET
+0.055 0.12 0.22 rg 48 36 499 36 re f
+BT /F2 8.5 Tf 1 1 1 rg 1 0 0 1 62.0 49.0 Tm (Release status: payment sandbox verification and release checks remain pending.) Tj ET
+0.85 0.89 0.92 RG 0.8 w 48 18 m 547 18 l S
+BT /F1 7.4 Tf 0.38 0.44 0.51 rg 1 0 0 1 48.0 4.0 Tm (FINAL PROJECT REPORT  |  09 DECEMBER 2026) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 4525 >>
+stream
+1 1 1 rg 0 0 595 842 re f
+BT /F2 8.5 Tf 0.055 0.12 0.22 rg 1 0 0 1 48.0 813.0 Tm (SMART MESS & HOSTEL SYSTEM) Tj ET
+BT /F2 7.8 Tf 0.38 0.44 0.51 rg 1 0 0 1 463.0 813.0 Tm (1. EXECUTIVE SUMMARY) Tj ET
+0.85 0.89 0.92 RG 0.8 w 48 799 m 547 799 l S
+BT /F2 20 Tf 0.055 0.12 0.22 rg 1 0 0 1 48.0 764.0 Tm (1. Executive Summary) Tj ET
+0.85 0.89 0.92 RG 0.65 w 48 743 m 547 743 l S
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 735.0 Tm (Smart Mess & Hostel System is a web-based management platform for student messes and hostels. It) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 721.0 Tm (brings meal planning, bazar and shared expenses, monthly accounting, rent management, notifications,) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 707.0 Tm (and operational reporting into a role-based application. The project responds to a common operational) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 693.0 Tm (problem: essential records are often spread across paper notebooks, messaging apps, and spreadsheets,) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 679.0 Tm (making it difficult to confirm current balances or review how a decision was made.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 658.0 Tm (The application connects daily member activity to manager workflows. Members can manage their meal) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 644.0 Tm (schedules, review their own balances and notifications, and submit payment records. Managers can) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 630.0 Tm (coordinate meals, record costs, review payments, manage hostel seats and rent, and view operational) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 616.0 Tm (summaries. The platform also supports multiple mess workspaces with tenant-scoped data access.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 595.0 Tm (The system has been deployed for production use, with the frontend hosted on Vercel, the backend) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 581.0 Tm (hosted on Render, and the MySQL-compatible database hosted on TiDB Cloud. The recorded project) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 567.0 Tm (validation includes 31 passing backend tests, backend syntax checks, frontend linting, and a) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 553.0 Tm (successful frontend production build.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 532.0 Tm (The project is not yet fully release-verified for online payment. A bKash Tokenized Checkout v2) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 518.0 Tm (sandbox flow has been implemented for monthly hisab and hostel rent, but provider credentials, public) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 504.0 Tm (HTTPS callback checks, database migration verification, and credential-backed end-to-end tests remain) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 490.0 Tm (outstanding. Live payment processing is not enabled. Nagad online checkout is deferred until official) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 476.0 Tm (merchant integration details are available.) Tj ET
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 455.0 Tm (Key Outcomes) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 436.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 436.0 Tm (A unified workflow for meals, expenses, monthly accounts, rent, and member communication.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 418.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 418.0 Tm (Role-aware screens and manager/member dashboards for routine operations.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 400.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 400.0 Tm (Audit and review workflows for disputes, payments, and other important actions.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 382.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 382.0 Tm (Production deployment across Vercel, Render, and TiDB Cloud.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 364.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 364.0 Tm (A documented release path that clearly distinguishes implemented code from external verification) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 351.0 Tm (still required.) Tj ET
+0.85 0.89 0.92 RG 0.8 w 48 36 m 547 36 l S
+BT /F1 7.4 Tf 0.38 0.44 0.51 rg 1 0 0 1 48.0 18.0 Tm (FINAL PROJECT REPORT  |  09 DECEMBER 2026) Tj ET
+BT /F2 8 Tf 0.055 0.12 0.22 rg 1 0 0 1 526.0 18.0 Tm (02) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 4706 >>
+stream
+1 1 1 rg 0 0 595 842 re f
+BT /F2 8.5 Tf 0.055 0.12 0.22 rg 1 0 0 1 48.0 813.0 Tm (SMART MESS & HOSTEL SYSTEM) Tj ET
+BT /F2 7.8 Tf 0.38 0.44 0.51 rg 1 0 0 1 421.0 813.0 Tm (2. BACKGROUND, PROBLEM, AND OB) Tj ET
+0.85 0.89 0.92 RG 0.8 w 48 799 m 547 799 l S
+BT /F2 20 Tf 0.055 0.12 0.22 rg 1 0 0 1 48.0 764.0 Tm (2. Background, Problem, and Objectives) Tj ET
+0.85 0.89 0.92 RG 0.65 w 48 743 m 547 743 l S
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 735.0 Tm (2.1 Background) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 716.0 Tm (Student messes and hostels depend on frequent coordination among residents and managers. Meal counts) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 702.0 Tm (change daily, food costs are shared, members may make payments at different times, and hostel rent is) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 688.0 Tm (tracked alongside room and seat assignments. When this information is kept in separate tools, people) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 674.0 Tm (must manually compare records before they can understand the current position.) Tj ET
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 653.0 Tm (2.2 Problem Statement) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 634.0 Tm (Paper records and informal spreadsheets can become outdated, incomplete, or difficult to reconcile.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 620.0 Tm (Transaction references may be disconnected from the relevant month or rent balance. Members may not) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 606.0 Tm (have a simple way to view their own records, while managers must spend time gathering information) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 592.0 Tm (from several sources. These conditions can lead to calculation mistakes, unclear dues, repeated) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 578.0 Tm (questions, and disagreements.) Tj ET
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 557.0 Tm (2.3 Project Objectives) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 538.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 538.0 Tm (Centralize meal, expense, accounting, rent, and notification workflows in one application.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 520.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 520.0 Tm (Reduce repetitive manual calculations through automated meal-rate, balance, and due workflows.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 502.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 502.0 Tm (Make member and manager responsibilities clearer through role-specific access and screens.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 484.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 484.0 Tm (Preserve reviewable histories for disputes, payment decisions, membership changes, and other) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 471.0 Tm (important operations.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 453.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 453.0 Tm (Support more than one mess workspace while keeping each workspace's data separated.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 435.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 435.0 Tm (Provide reporting and an installable-web-app foundation that is usable on common devices.) Tj ET
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 417.0 Tm (2.4 Project Scope) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 398.0 Tm (The delivered scope includes account roles, meal scheduling, bazar and expense records, monthly) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 384.0 Tm (hisab, payment review, settlements, disputes, audit history, inventory, a bazar planner, member) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 370.0 Tm (notifications, hostel rooms and seats, rent ledgers, dashboards, analytics, PDF printing, and PWA) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 356.0 Tm (support.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 335.0 Tm (Payment integrations have a deliberate boundary. Existing transaction-reference submissions remain) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 321.0 Tm (available for manager review. bKash online checkout is implemented for sandbox testing only. Live) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 307.0 Tm (charges and Nagad online checkout are not part of the verified release scope at this time.) Tj ET
+0.85 0.89 0.92 RG 0.8 w 48 36 m 547 36 l S
+BT /F1 7.4 Tf 0.38 0.44 0.51 rg 1 0 0 1 48.0 18.0 Tm (FINAL PROJECT REPORT  |  09 DECEMBER 2026) Tj ET
+BT /F2 8 Tf 0.055 0.12 0.22 rg 1 0 0 1 526.0 18.0 Tm (03) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 4876 >>
+stream
+1 1 1 rg 0 0 595 842 re f
+BT /F2 8.5 Tf 0.055 0.12 0.22 rg 1 0 0 1 48.0 813.0 Tm (SMART MESS & HOSTEL SYSTEM) Tj ET
+BT /F2 7.8 Tf 0.38 0.44 0.51 rg 1 0 0 1 421.0 813.0 Tm (3. USERS, PERMISSIONS, AND MAI) Tj ET
+0.85 0.89 0.92 RG 0.8 w 48 799 m 547 799 l S
+BT /F2 20 Tf 0.055 0.12 0.22 rg 1 0 0 1 48.0 764.0 Tm (3. Users, Permissions, and Main Workflows) Tj ET
+0.85 0.89 0.92 RG 0.65 w 48 743 m 547 743 l S
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 735.0 Tm (3.1 User Groups) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 716.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 716.0 Tm (Super administrators manage platform-level access and support the operation of multiple mess) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 703.0 Tm (workspaces.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 685.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 685.0 Tm (Managers handle workspace operations such as meals, bazar and expenses, member requests, monthly) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 672.0 Tm (accounting, payment review, and hostel administration.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 654.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 654.0 Tm (Members manage their own meal schedules, view personal balances and notifications, and submit) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 641.0 Tm (payment information.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 623.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 623.0 Tm (Hostel operations are managed by authorized managers; hostel members receive a read-only rent ledger) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 610.0 Tm (for their own workspace.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 592.0 Tm (Access to tenant data and operations is enforced in the application rather than relying only on what) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 578.0 Tm (is shown in the interface. A user's role determines which actions are available, and workspace) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 564.0 Tm (membership is used to scope records.) Tj ET
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 543.0 Tm (3.2 Monthly Mess Workflow) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 524.0 Tm (1. Members update meal on/off selections before the 9 PM Bangladesh-time cutoff. 2. Managers monitor) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 510.0 Tm (the current meal sheet, with updates delivered through the real-time event layer. 3. Bazar purchases) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 496.0 Tm (and shared expenses are recorded, with receipt upload available for supporting evidence. 4. The) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 482.0 Tm (system uses the recorded costs and meal counts to calculate monthly rates and member balances. 5.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 468.0 Tm (Members submit payment information. A manager reviews and confirms or rejects pending submissions. 6.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 454.0 Tm (Once the month is ready, managers can finalize the hisab and use the settlement workflow to) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 440.0 Tm (coordinate remaining transfers.) Tj ET
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 419.0 Tm (3.3 Hostel Rent Workflow) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 400.0 Tm (Managers create rooms and seats, assign active members, set rent, and generate monthly dues. Members) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 386.0 Tm (can submit full or partial rent payments with a method and transaction reference, and may attach a) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 372.0 Tm (note or receipt. Managers review each submission. The rent ledger distinguishes billed amounts,) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 358.0 Tm (confirmed payments, pending submissions, and outstanding balances.) Tj ET
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 337.0 Tm (3.4 Review and Accountability Workflow) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 318.0 Tm (Members can raise meal disputes and review their own dispute history. Managers can review workspace) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 304.0 Tm (disputes and record decisions. Important events are audit logged, and relevant membership, rent, and) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 290.0 Tm (payment actions can generate notifications. These workflows are intended to make decisions easier to) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 276.0 Tm (trace and follow up.) Tj ET
+0.85 0.89 0.92 RG 0.8 w 48 36 m 547 36 l S
+BT /F1 7.4 Tf 0.38 0.44 0.51 rg 1 0 0 1 48.0 18.0 Tm (FINAL PROJECT REPORT  |  09 DECEMBER 2026) Tj ET
+BT /F2 8 Tf 0.055 0.12 0.22 rg 1 0 0 1 526.0 18.0 Tm (04) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 4681 >>
+stream
+1 1 1 rg 0 0 595 842 re f
+BT /F2 8.5 Tf 0.055 0.12 0.22 rg 1 0 0 1 48.0 813.0 Tm (SMART MESS & HOSTEL SYSTEM) Tj ET
+BT /F2 7.8 Tf 0.38 0.44 0.51 rg 1 0 0 1 421.0 813.0 Tm (4. FUNCTIONAL CAPABILITIES: ME) Tj ET
+0.85 0.89 0.92 RG 0.8 w 48 799 m 547 799 l S
+BT /F2 20 Tf 0.055 0.12 0.22 rg 1 0 0 1 48.0 764.0 Tm (4. Functional Capabilities: Meals and Accounting) Tj ET
+0.85 0.89 0.92 RG 0.65 w 48 743 m 547 743 l S
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 735.0 Tm (4.1 Meal Planning) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 716.0 Tm (Members can update meal availability through their account, subject to the 9 PM cutoff in Bangladesh) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 702.0 Tm (time. Managers have a live view of meal information, helping them plan food quantities with more) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 688.0 Tm (current data. Socket.IO supports real-time delivery of meal updates between the frontend and backend.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 667.0 Tm (The meal workflow is connected to monthly accounting: meal totals are used in the calculation of the) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 653.0 Tm (monthly meal rate. The cutoff and update history help establish a predictable daily process, while) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 639.0 Tm (role restrictions keep member actions separate from manager operations.) Tj ET
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 618.0 Tm (4.2 Bazar, Expenses, and Inventory) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 599.0 Tm (Managers and authorized users can maintain bazar and expense records used in the monthly accounts.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 585.0 Tm (Receipt uploads provide supporting documentation for purchases. The inventory module allows managers) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 571.0 Tm (to maintain stock items, record signed adjustments with a reason, and monitor low-stock thresholds.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 557.0 Tm (Stock cannot be adjusted below zero, and inventory actions are audit logged.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 536.0 Tm (The bazar planner uses recorded costs and meal information to produce a month-to-date forecast. It) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 522.0 Tm (projects month-end totals and an estimated meal rate based on observed daily averages. The estimate) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 508.0 Tm (is intended for planning and is labeled as an estimate rather than a final account result.) Tj ET
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 487.0 Tm (4.3 Monthly Hisab and Payment Records) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 468.0 Tm (Monthly hisab brings the period's meal counts, recorded costs, contribution credits, and payment) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 454.0 Tm (records together. Managers can generate or refresh an open monthly hisab, review member balances, and) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 440.0 Tm (finalize a past month after pending payments have been resolved. Finalized hisabs and their payments) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 426.0 Tm (are locked from ordinary changes so that a completed period remains stable.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 405.0 Tm (Members can submit payment records that remain pending until a manager confirms or marks them failed.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 391.0 Tm (Confirmed payments are incorporated into the account workflow. Refresh operations replay confirmed) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 377.0 Tm (payments and apply validation safeguards when a recorded payment would exceed the payer's remaining) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 363.0 Tm (due.) Tj ET
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 342.0 Tm (4.4 Settlement) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 323.0 Tm (For finalized accounts, the settlement module can generate deterministic transfers between members) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 309.0 Tm (and managers can mark transfers as paid. Generation is idempotent when transfer rows already exist,) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 295.0 Tm (reducing the risk of duplicate settlement instructions. Settlement actions are audit logged.) Tj ET
+0.85 0.89 0.92 RG 0.8 w 48 36 m 547 36 l S
+BT /F1 7.4 Tf 0.38 0.44 0.51 rg 1 0 0 1 48.0 18.0 Tm (FINAL PROJECT REPORT  |  09 DECEMBER 2026) Tj ET
+BT /F2 8 Tf 0.055 0.12 0.22 rg 1 0 0 1 526.0 18.0 Tm (05) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 4769 >>
+stream
+1 1 1 rg 0 0 595 842 re f
+BT /F2 8.5 Tf 0.055 0.12 0.22 rg 1 0 0 1 48.0 813.0 Tm (SMART MESS & HOSTEL SYSTEM) Tj ET
+BT /F2 7.8 Tf 0.38 0.44 0.51 rg 1 0 0 1 421.0 813.0 Tm (5. FUNCTIONAL CAPABILITIES: HO) Tj ET
+0.85 0.89 0.92 RG 0.8 w 48 799 m 547 799 l S
+BT /F2 20 Tf 0.055 0.12 0.22 rg 1 0 0 1 48.0 764.0 Tm (5. Functional Capabilities: Hostel, Trust, and Reporting) Tj ET
+0.85 0.89 0.92 RG 0.65 w 48 743 m 547 743 l S
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 735.0 Tm (5.1 Hostel and Rent Management) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 716.0 Tm (The hostel module supports room and seat administration, active-member assignment, rent) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 702.0 Tm (configuration, and monthly due generation. It also supports full or partial rent submissions.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 688.0 Tm (Managers review submissions, while members receive a read-only ledger showing their rent position.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 674.0 Tm (Payment references and receipts are limited to the submitting member and authorized hostel managers.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 653.0 Tm (Membership removal and restoration are handled with rent history in mind. Removing a member frees an) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 639.0 Tm (assigned seat while preserving rent records. Restoring a removed member starts a new joined-at) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 625.0 Tm (period; the current schema does not retain a complete history of every membership period.) Tj ET
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 604.0 Tm (5.2 Disputes, Audit History, and Notifications) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 585.0 Tm (The dispute workflow lets members submit meal-related concerns and managers review, approve, or) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 571.0 Tm (reject them with a reply. Workspace-scoped audit history supports review of important actions with) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 557.0 Tm (entity filtering and pagination. Notifications provide an inbox for unread and read messages and are) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 543.0 Tm (produced for selected membership, seat, and rent events.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 522.0 Tm (Together, these features provide operational context: users can see relevant updates, managers can) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 508.0 Tm (review requests, and important decisions have a traceable record.) Tj ET
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 487.0 Tm (5.3 Dashboards and Analytics) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 468.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 468.0 Tm (Manager dashboard: summarizes operational activity and key current account information.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 450.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 450.0 Tm (Six-month analytics: presents historical trends for activity such as spending, meals, and) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 437.0 Tm (outstanding balances.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 419.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 419.0 Tm (Member home: provides a personal view of meal activity, monthly balance, and notifications.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 401.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 401.0 Tm (Profile: displays role-aware account information in a read-only profile view.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 383.0 Tm (These pages organize existing system information for faster review; they do not replace the) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 369.0 Tm (underlying manager workflows or payment approval steps.) Tj ET
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 348.0 Tm (5.4 PDF Reports and PWA) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 329.0 Tm (Monthly hisab can be printed or saved as PDF through the browser's print dialog. The frontend) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 315.0 Tm (includes a web manifest, app icon, service worker, and a generic offline page to support installation) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 301.0 Tm (and basic offline navigation. The service worker intentionally does not cache authenticated pages or) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 287.0 Tm (API responses.) Tj ET
+0.85 0.89 0.92 RG 0.8 w 48 36 m 547 36 l S
+BT /F1 7.4 Tf 0.38 0.44 0.51 rg 1 0 0 1 48.0 18.0 Tm (FINAL PROJECT REPORT  |  09 DECEMBER 2026) Tj ET
+BT /F2 8 Tf 0.055 0.12 0.22 rg 1 0 0 1 526.0 18.0 Tm (06) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 4845 >>
+stream
+1 1 1 rg 0 0 595 842 re f
+BT /F2 8.5 Tf 0.055 0.12 0.22 rg 1 0 0 1 48.0 813.0 Tm (SMART MESS & HOSTEL SYSTEM) Tj ET
+BT /F2 7.8 Tf 0.38 0.44 0.51 rg 1 0 0 1 421.0 813.0 Tm (6. TECHNICAL ARCHITECTURE AND ) Tj ET
+0.85 0.89 0.92 RG 0.8 w 48 799 m 547 799 l S
+BT /F2 20 Tf 0.055 0.12 0.22 rg 1 0 0 1 48.0 764.0 Tm (6. Technical Architecture and Production Deployment) Tj ET
+0.85 0.89 0.92 RG 0.65 w 48 743 m 547 743 l S
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 735.0 Tm (6.1 Application Components) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 716.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 716.0 Tm (Frontend: Next.js and React, providing role-specific pages and the installable-web-app foundation.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 698.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 698.0 Tm (Backend: Node.js and Express, exposing application APIs and handling business rules.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 680.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 680.0 Tm (Real-time updates: Socket.IO supports live meal updates between members and manager views.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 662.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 662.0 Tm (Database: MySQL-compatible relational storage, with the production database hosted on TiDB Cloud.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 644.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 644.0 Tm (Production hosting: Vercel hosts the frontend, Render hosts the backend, and TiDB Cloud hosts the) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 631.0 Tm (database.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 613.0 Tm (The deployed components communicate over network APIs. The backend is responsible for validation,) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 599.0 Tm (access control, and persistence; the frontend provides user workflows and displays the data allowed) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 585.0 Tm (for the current role.) Tj ET
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 564.0 Tm (6.2 Deployment Configuration) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 545.0 Tm (The release guide documents Node.js 20 or newer and environment-based configuration. Frontend and) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 531.0 Tm (backend environment templates are committed as examples; actual credentials belong in deployment) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 517.0 Tm (secrets or ignored local environment files. Production endpoints should use HTTPS, and database SSL) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 503.0 Tm (should be configured according to the deployment environment.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 482.0 Tm (The project uses SQL migrations for schema changes. The gateway checkout feature requires migration) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 468.0 Tm (005_gateway_checkouts.sql. Existing installations must check migration history and apply only) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 454.0 Tm (migrations that are not already present. The release guide provides a separate migration order for a) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 440.0 Tm (new database and warns against reapplying migrations already represented in the base schema.) Tj ET
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 419.0 Tm (6.3 Operational Considerations) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 400.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 400.0 Tm (The bKash authorization-token cache is currently process-local. Sandbox use is documented for a) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 387.0 Tm (single backend instance.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 369.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 369.0 Tm (Horizontal scaling would require a shared, rate-limit-aware token store before the checkout flow is) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 356.0 Tm (considered ready for that deployment model.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 338.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 338.0 Tm (The production health and database checks should be run against the deployed services as part of) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 325.0 Tm (release verification.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 307.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 307.0 Tm (Demo seed scripts must not be run against production data.) Tj ET
+0.85 0.89 0.92 RG 0.8 w 48 36 m 547 36 l S
+BT /F1 7.4 Tf 0.38 0.44 0.51 rg 1 0 0 1 48.0 18.0 Tm (FINAL PROJECT REPORT  |  09 DECEMBER 2026) Tj ET
+BT /F2 8 Tf 0.055 0.12 0.22 rg 1 0 0 1 526.0 18.0 Tm (07) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 4819 >>
+stream
+1 1 1 rg 0 0 595 842 re f
+BT /F2 8.5 Tf 0.055 0.12 0.22 rg 1 0 0 1 48.0 813.0 Tm (SMART MESS & HOSTEL SYSTEM) Tj ET
+BT /F2 7.8 Tf 0.38 0.44 0.51 rg 1 0 0 1 421.0 813.0 Tm (7. DATA PROTECTION, PAYMENT CO) Tj ET
+0.85 0.89 0.92 RG 0.8 w 48 799 m 547 799 l S
+BT /F2 20 Tf 0.055 0.12 0.22 rg 1 0 0 1 48.0 764.0 Tm (7. Data Protection, Payment Controls, and Known Boundaries) Tj ET
+0.85 0.89 0.92 RG 0.65 w 48 743 m 547 743 l S
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 735.0 Tm (7.1 Access and Data Integrity) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 716.0 Tm (The application uses role checks and tenant-scoped operations so that users work within the correct) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 702.0 Tm (mess workspace. Important operations such as payment review, disputes, membership changes, inventory) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 688.0 Tm (changes, and rent actions are covered by audit or notification workflows where implemented. Finalized) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 674.0 Tm (monthly accounts are protected from ordinary edits, and payment and rent ledgers distinguish pending) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 660.0 Tm (submissions from confirmed amounts.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 639.0 Tm (For sensitive data, deployment credentials are not stored in committed source files. The repository) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 625.0 Tm (includes environment templates for configuration guidance, but live merchant credentials, database) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 611.0 Tm (passwords, and signing secrets must be supplied through deployment secret management or ignored local) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 597.0 Tm (environment files.) Tj ET
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 576.0 Tm (7.2 bKash Sandbox Verification) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 557.0 Tm (The bKash Tokenized Checkout v2 integration is a sandbox implementation for monthly hisab and hostel) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 543.0 Tm (rent. A browser redirect or callback parameter alone does not confirm a payment. The backend verifies) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 529.0 Tm (provider-side details, including the payment identifier, invoice, BDT currency, amount, intent, payer) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 515.0 Tm (reference, and transaction identifier. A provider-verified payment remains subject to the existing) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 501.0 Tm (manager review workflow.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 480.0 Tm (The integration does not initiate live charges. If a manager rejects a provider-verified payment, the) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 466.0 Tm (release guide requires the refund to be handled through the bKash merchant portal and the provider) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 452.0 Tm (reference to be retained.) Tj ET
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 431.0 Tm (7.3 Integration and Data Model Limitations) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 412.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 412.0 Tm (bKash merchant sandbox credentials and end-to-end callback reachability have not yet been confirmed.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 394.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 394.0 Tm (Migration 005 must be checked against the deployed database and applied only if it is missing.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 376.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 376.0 Tm (Nagad online checkout is deferred until official merchant integration documentation is available;) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 363.0 Tm (transaction-reference submissions remain supported.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 345.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 345.0 Tm (Membership history is not fully periodized in the current schema, limiting reconstruction of default) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 332.0 Tm (meal counts for a removed member's past period.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 314.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 314.0 Tm (A process-local token cache is not suitable for horizontally scaled checkout traffic without a) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 301.0 Tm (shared token strategy.) Tj ET
+0.85 0.89 0.92 RG 0.8 w 48 36 m 547 36 l S
+BT /F1 7.4 Tf 0.38 0.44 0.51 rg 1 0 0 1 48.0 18.0 Tm (FINAL PROJECT REPORT  |  09 DECEMBER 2026) Tj ET
+BT /F2 8 Tf 0.055 0.12 0.22 rg 1 0 0 1 526.0 18.0 Tm (08) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 19 0 R >>
+endobj
+21 0 obj
+<< /Length 4454 >>
+stream
+1 1 1 rg 0 0 595 842 re f
+BT /F2 8.5 Tf 0.055 0.12 0.22 rg 1 0 0 1 48.0 813.0 Tm (SMART MESS & HOSTEL SYSTEM) Tj ET
+BT /F2 7.8 Tf 0.38 0.44 0.51 rg 1 0 0 1 421.0 813.0 Tm (8. TESTING, CURRENT STATUS, AN) Tj ET
+0.85 0.89 0.92 RG 0.8 w 48 799 m 547 799 l S
+BT /F2 20 Tf 0.055 0.12 0.22 rg 1 0 0 1 48.0 764.0 Tm (8. Testing, Current Status, and Release Readiness) Tj ET
+0.85 0.89 0.92 RG 0.65 w 48 743 m 547 743 l S
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 735.0 Tm (8.1 Recorded Validation) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 716.0 Tm (The latest recorded development validation for the delivered changes included:) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 695.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 695.0 Tm (Backend: 31 automated tests passed.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 677.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 677.0 Tm (Backend syntax: syntax checks passed for the relevant JavaScript files.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 659.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 659.0 Tm (Frontend lint: ESLint completed successfully.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 641.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 641.0 Tm (Frontend build: the production build completed successfully.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 623.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 623.0 Tm (Presentation deliverable: the English presentation was checked for slide count and valid package) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 610.0 Tm (XML.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 592.0 Tm (These checks provide evidence that the local implementation builds and that the tested backend) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 578.0 Tm (behaviors pass. They do not replace validation against live deployment configuration or provider) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 564.0 Tm (systems.) Tj ET
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 543.0 Tm (8.2 Implementation Status) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 524.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 524.0 Tm (Steps 1-11: documented as implemented and complete in the project progress notes.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 506.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 506.0 Tm (Step 12 - monthly PDF and PWA foundation: implemented.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 488.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 488.0 Tm (Step 12 - manager/member dashboard pages: implemented and included in frontend validation.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 470.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 470.0 Tm (Step 12 - bKash sandbox checkout code: implemented for monthly hisab and hostel rent.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 452.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 452.0 Tm (Step 12 - Nagad online checkout: deferred.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 434.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 434.0 Tm (Step 12 - release readiness: still in progress pending migration and deployment verification plus) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 421.0 Tm (credential-backed sandbox smoke tests.) Tj ET
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 403.0 Tm (8.3 Release Decision) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 384.0 Tm (The production frontend, backend, and database are deployed according to the project team's) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 370.0 Tm (environment information. However, the available evidence does not establish that the bKash sandbox) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 356.0 Tm (flow has completed end-to-end against provider credentials or the deployed HTTPS callback. The) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 342.0 Tm (project should therefore be described as deployed with payment sandbox validation pending, not as) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 328.0 Tm (having fully verified online payments.) Tj ET
+0.85 0.89 0.92 RG 0.8 w 48 36 m 547 36 l S
+BT /F1 7.4 Tf 0.38 0.44 0.51 rg 1 0 0 1 48.0 18.0 Tm (FINAL PROJECT REPORT  |  09 DECEMBER 2026) Tj ET
+BT /F2 8 Tf 0.055 0.12 0.22 rg 1 0 0 1 526.0 18.0 Tm (09) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 21 0 R >>
+endobj
+23 0 obj
+<< /Length 5287 >>
+stream
+1 1 1 rg 0 0 595 842 re f
+BT /F2 8.5 Tf 0.055 0.12 0.22 rg 1 0 0 1 48.0 813.0 Tm (SMART MESS & HOSTEL SYSTEM) Tj ET
+BT /F2 7.8 Tf 0.38 0.44 0.51 rg 1 0 0 1 421.0 813.0 Tm (9. RECOMMENDED ROADMAP AND CON) Tj ET
+0.85 0.89 0.92 RG 0.8 w 48 799 m 547 799 l S
+BT /F2 20 Tf 0.055 0.12 0.22 rg 1 0 0 1 48.0 764.0 Tm (9. Recommended Roadmap and Conclusion) Tj ET
+0.85 0.89 0.92 RG 0.65 w 48 743 m 547 743 l S
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 735.0 Tm (9.1 Immediate Release Checklist) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 716.0 Tm (1. Inspect the deployed database migration history and confirm whether migration 005 is present. 2.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 702.0 Tm (If migration 005 is absent, apply it using the documented order and verify the resulting checkout) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 688.0 Tm (tables. 3. Obtain authorized bKash sandbox merchant credentials and store them only in backend) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 674.0 Tm (deployment secrets. 4. Configure the public HTTPS backend callback URL and confirm that the provider) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 660.0 Tm (can reach it. 5. Run sandbox checkout scenarios for both monthly hisab and hostel rent. 6. Verify) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 646.0 Tm (successful provider-side payment details, failed or cancelled flows, manager review, and the final) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 632.0 Tm (ledger state. 7. Check deployed health and database endpoints, review logs, and document the test) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 618.0 Tm (evidence before deciding on release readiness.) Tj ET
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 597.0 Tm (9.2 Future Improvements) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 578.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 578.0 Tm (Complete the bKash sandbox validation and decide on production payment enablement only after a) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 565.0 Tm (separate security and operational review.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 547.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 547.0 Tm (Add official Nagad checkout if and when merchant integration details are approved and available.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 529.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 529.0 Tm (Introduce a shared, rate-limit-aware token store if the backend is scaled to multiple instances.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 511.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 511.0 Tm (Consider fuller membership-period history to improve historical meal and account reconstruction.) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 493.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 493.0 Tm (Continue improving exports and reporting based on manager and member feedback.) Tj ET
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 475.0 Tm (9.3 Conclusion) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 456.0 Tm (Smart Mess & Hostel System provides a connected digital workflow for meals, bazar and expenses,) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 442.0 Tm (monthly accounts, hostel rent, settlement, notifications, and operational reporting. It combines) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 428.0 Tm (member-facing self-service with manager review and workspace-scoped records. The production) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 414.0 Tm (deployment establishes a real operating environment, while recorded tests and frontend build checks) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 400.0 Tm (provide implementation evidence.) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 379.0 Tm (The remaining work is specific and measurable: verify the deployed migration state, configure) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 365.0 Tm (authorized sandbox credentials and a reachable HTTPS callback, and complete payment smoke tests for) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 351.0 Tm (both supported checkout categories. Until that work is complete, the accurate project status is that) Tj ET
+BT /F1 9.6 Tf 0.14 0.19 0.26 rg 1 0 0 1 48.0 337.0 Tm (Step 12 is in progress and live payment readiness has not been established.) Tj ET
+BT /F2 12.3 Tf 0.02 0.55 0.53 rg 1 0 0 1 48.0 316.0 Tm (Project Team) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 297.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 297.0 Tm (Riya Rani Dhar) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 279.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 279.0 Tm (Ayshi Dhali Moon) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 261.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 261.0 Tm (Afif Mahabub) Tj ET
+BT /F2 10 Tf 0.02 0.55 0.53 rg 1 0 0 1 57.0 243.0 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.14 0.19 0.26 rg 1 0 0 1 73.0 243.0 Tm (Nowrin Ibrahim Shaina) Tj ET
+0.85 0.89 0.92 RG 0.8 w 48 36 m 547 36 l S
+BT /F1 7.4 Tf 0.38 0.44 0.51 rg 1 0 0 1 48.0 18.0 Tm (FINAL PROJECT REPORT  |  09 DECEMBER 2026) Tj ET
+BT /F2 8 Tf 0.055 0.12 0.22 rg 1 0 0 1 526.0 18.0 Tm (10) Tj ET
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 23 0 R >>
+endobj
+xref
+0 25
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000184 00000 n 
+0000000254 00000 n 
+0000000329 00000 n 
+0000002713 00000 n 
+0000002849 00000 n 
+0000007425 00000 n 
+0000007561 00000 n 
+0000012318 00000 n 
+0000012455 00000 n 
+0000017383 00000 n 
+0000017521 00000 n 
+0000022254 00000 n 
+0000022392 00000 n 
+0000027213 00000 n 
+0000027351 00000 n 
+0000032248 00000 n 
+0000032386 00000 n 
+0000037257 00000 n 
+0000037395 00000 n 
+0000041901 00000 n 
+0000042039 00000 n 
+0000047378 00000 n 
+trailer
+<< /Size 25 /Root 1 0 R >>
+startxref
+47516
+%%EOF
