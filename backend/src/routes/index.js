@@ -13,6 +13,8 @@ router.use("/payments", require("./payments"));
 router.use("/settlements", require("./settlements"));
 router.use("/disputes", require("./disputes"));
 router.use("/audit-logs", require("./audit-logs"));
+router.use("/inventory", require("./inventory"));
+router.use("/planner", require("./planner"));
 
 
 module.exports = router;
