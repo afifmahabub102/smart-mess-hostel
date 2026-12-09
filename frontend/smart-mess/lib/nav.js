@@ -8,6 +8,7 @@ export const NAV = {
     ["settlement", "Settlement"],
     ["disputes", "Disputes"],
     ["seat", "My seat & rent"],
+    ["rent-ledger", "Rent transparency"],
     ["notifications", "Notifications"],
     ["profile", "Profile"],
   ],
@@ -30,11 +31,14 @@ export const NAV = {
     ["#", "Reports"],
     ["analytics", "Analytics"],
     ["audit-log", "Audit log"],
+    ["notifications", "Notifications"],
     ["profile", "Profile"],
   ],
   hostel_manager: [
+    ["members", "Members"],
     ["rooms", "Rooms & seats"],
     ["rent", "Rent & dues"],
+    ["notifications", "Notifications"],
     ["profile", "Profile"],
   ],
   admin: [

@@ -23,11 +23,18 @@ export default function MessPage() {
   const [type, setType] = useState("mess");
   const [msg, setMsg] = useState("");
   const [error, setError] = useState("");
+  const [notificationData, setNotificationData] = useState({
+    notifications: [],
+    unreadCount: 0,
+  });
+  const [notificationError, setNotificationError] = useState("");
 
   const refresh = useCallback(async () => {
     const data = await api("/auth/me");
     saveMesses(data.messes);
     setMesses(data.messes);
+    const notifications = await api("/notifications");
+    setNotificationData(notifications);
   }, []);
 
   useEffect(() => {
@@ -47,6 +54,16 @@ export default function MessPage() {
           clearAuth();
           router.replace("/login");
         }
+      });
+    api("/notifications")
+      .then((data) => {
+        if (!cancelled) {
+          setNotificationData(data);
+          setNotificationError("");
+        }
+      })
+      .catch((err) => {
+        if (!cancelled) setNotificationError(err.message);
       });
     return () => {
       cancelled = true;
@@ -80,6 +97,17 @@ export default function MessPage() {
       await refresh();
     } catch (err) {
       setError(err.message);
+    }
+  }
+
+  async function markNotificationRead(id) {
+    setNotificationError("");
+    try {
+      await api(`/notifications/${id}/read`, { method: "PATCH" });
+      const data = await api("/notifications");
+      setNotificationData(data);
+    } catch (err) {
+      setNotificationError(err.message);
     }
   }
 
@@ -130,6 +158,46 @@ export default function MessPage() {
           <p className="rounded-lg bg-teal-100 p-3 text-sm text-teal-900">
             {msg}
           </p>
+        )}
+        {notificationData.notifications.length > 0 && (
+          <section className="space-y-2 rounded-2xl border border-slate-200 bg-white p-4">
+            <div className="flex items-center justify-between">
+              <h2 className="font-semibold">Notifications</h2>
+              <span className="text-xs text-slate-500">
+                {notificationData.unreadCount} unread
+              </span>
+            </div>
+            {notificationError && (
+              <p className="rounded-lg bg-red-100 p-2 text-sm text-red-800">
+                {notificationError}
+              </p>
+            )}
+            {notificationData.notifications.slice(0, 5).map((notification) => (
+              <div
+                key={notification.id}
+                className={`flex items-start justify-between gap-3 rounded-lg p-2 ${
+                  notification.isRead ? "bg-slate-50" : "bg-teal-50"
+                }`}
+              >
+                <p className="text-sm">
+                  {notification.tenantName && (
+                    <span className="font-semibold">
+                      {notification.tenantName}:{" "}
+                    </span>
+                  )}
+                  {notification.message}
+                </p>
+                {!notification.isRead && (
+                  <button
+                    onClick={() => markNotificationRead(notification.id)}
+                    className="shrink-0 text-xs font-semibold text-teal-800 underline"
+                  >
+                    Mark read
+                  </button>
+                )}
+              </div>
+            ))}
+          </section>
         )}
         {messes.length === 0 && (
           <p className="text-sm text-slate-500">

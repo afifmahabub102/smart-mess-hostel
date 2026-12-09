@@ -7,6 +7,8 @@ const {
   requireRole,
 } = require("../middleware/auth");
 const { getMemberships } = require("../utils/memberships");
+const { notifyTenantManagers } = require("../utils/notifications");
+const { updateMemberStatus } = require("../utils/member-actions");
 
 const router = express.Router();
 router.use(authenticate);
@@ -88,37 +90,68 @@ router.post("/join", async (req, res) => {
   if (tenant.status === "blocked")
     return res.status(403).json({ error: "This mess is blocked" });
 
-  const [existing] = await pool.query(
-    "SELECT status FROM memberships WHERE tenant_id = ? AND user_id = ?",
-    [tenant.id, req.user.userId],
-  );
-  if (existing.length) {
-    if (existing[0].status === "removed") {
-      await pool.query(
-        "UPDATE memberships SET status = 'pending' WHERE tenant_id = ? AND user_id = ?",
-        [tenant.id, req.user.userId],
-      );
-      return res.json({
-        tenantId: tenant.id,
-        name: tenant.name,
-        status: "pending",
-      });
-    }
-    return res.status(409).json({
-      error:
+  const conn = await pool.getConnection();
+  try {
+    await conn.beginTransaction();
+    const [existing] = await conn.query(
+      `SELECT status FROM memberships
+       WHERE tenant_id = ? AND user_id = ? FOR UPDATE`,
+      [tenant.id, req.user.userId],
+    );
+    if (existing.length) {
+      if (existing[0].status === "removed") {
+        await conn.query(
+          `UPDATE memberships
+           SET status = 'pending', joined_at = CURRENT_TIMESTAMP
+           WHERE tenant_id = ? AND user_id = ?`,
+          [tenant.id, req.user.userId],
+        );
+        await notifyTenantManagers(
+          conn,
+          tenant.id,
+          "membership.requested",
+          `A new member requested to join ${tenant.name}.`,
+        );
+        await conn.commit();
+        return res.json({
+          tenantId: tenant.id,
+          name: tenant.name,
+          status: "pending",
+        });
+      }
+      const error = new Error(
         existing[0].status === "pending"
           ? "Join request already sent"
           : "You are already a member",
-    });
-  }
+      );
+      error.status = 409;
+      throw error;
+    }
 
-  await pool.query(
-    "INSERT INTO memberships (tenant_id, user_id, role, status) VALUES (?, ?, 'member', 'pending')",
-    [tenant.id, req.user.userId],
-  );
-  res
-    .status(201)
-    .json({ tenantId: tenant.id, name: tenant.name, status: "pending" });
+    await conn.query(
+      "INSERT INTO memberships (tenant_id, user_id, role, status) VALUES (?, ?, 'member', 'pending')",
+      [tenant.id, req.user.userId],
+    );
+    await notifyTenantManagers(
+      conn,
+      tenant.id,
+      "membership.requested",
+      `A new member requested to join ${tenant.name}.`,
+    );
+    await conn.commit();
+    res
+      .status(201)
+      .json({ tenantId: tenant.id, name: tenant.name, status: "pending" });
+  } catch (err) {
+    await conn.rollback();
+    if (err.status) return res.status(err.status).json({ error: err.message });
+    if (err.code === "ER_DUP_ENTRY") {
+      return res.status(409).json({ error: "Join request already sent" });
+    }
+    throw err;
+  } finally {
+    conn.release();
+  }
 });
 
 // Mess bachle notun token (tenantId shoho)
@@ -174,33 +207,33 @@ router.patch(
   requireTenant,
   requireRole("manager", "hostel_manager"),
   async (req, res) => {
-    const { action } = req.body;
-    if (!["accept", "decline"].includes(action)) {
+    const userId = Number(req.params.userId);
+    if (!["accept", "decline"].includes(req.body.action)) {
       return res
         .status(400)
         .json({ error: "action must be accept or decline" });
     }
-    const status = action === "accept" ? "active" : "removed";
-    const [r] = await pool.query(
-      "UPDATE memberships SET status = ? WHERE tenant_id = ? AND user_id = ? AND status = 'pending'",
-      [status, req.user.tenantId, req.params.userId],
-    );
-    if (!r.affectedRows)
-      return res
-        .status(404)
-        .json({ error: "No pending request for this user" });
-
-    await pool.query(
-      "INSERT INTO audit_logs (tenant_id, user_id, action, entity_type, entity_id) VALUES (?, ?, ?, ?, ?)",
-      [
-        req.user.tenantId,
-        req.user.userId,
-        `member.${action}`,
-        "membership",
-        req.params.userId,
-      ],
-    );
-    res.json({ userId: Number(req.params.userId), status });
+    if (!Number.isInteger(userId) || userId < 1) {
+      return res.status(400).json({ error: "Invalid user id" });
+    }
+    const conn = await pool.getConnection();
+    try {
+      await conn.beginTransaction();
+      const result = await updateMemberStatus(conn, {
+        tenantId: req.user.tenantId,
+        managerId: req.user.userId,
+        userId,
+        action: req.body.action,
+      });
+      await conn.commit();
+      res.json(result);
+    } catch (err) {
+      await conn.rollback();
+      if (err.status) return res.status(err.status).json({ error: err.message });
+      throw err;
+    } finally {
+      conn.release();
+    }
   },
 );
 
