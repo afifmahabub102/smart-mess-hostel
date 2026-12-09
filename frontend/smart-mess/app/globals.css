@@ -24,3 +24,23 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+@media print {
+  @page {
+    margin: 14mm;
+  }
+
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  .hisab-report {
+    color: #000 !important;
+  }
+
+  .hisab-report section,
+  .hisab-report > div {
+    break-inside: avoid;
+  }
+}

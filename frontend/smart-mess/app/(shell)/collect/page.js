@@ -223,11 +223,31 @@ export default function CollectPaymentsPage() {
                         <td className="py-2.5">{payment.name}</td>
                         <td>{money(payment.amount)}</td>
                         <td className="capitalize">{payment.method}</td>
-                        <td>{payment.txnRef || "—"}</td>
+                        <td>
+                          {payment.txnRef || "—"}
+                          {payment.gatewayStatus === "initiated" && (
+                            <span className="block text-xs text-amber-800">
+                              bKash checkout pending; wait for its callback
+                            </span>
+                          )}
+                          {payment.gatewayStatus === "verified" && (
+                            <span className="block text-xs text-teal-800">
+                              bKash verified; refund before marking failed
+                            </span>
+                          )}
+                        </td>
                         <td className="capitalize">{payment.status}</td>
                         <td className="text-right">
                           {hisab.status === "open" &&
-                            payment.status === "pending" && (
+                            payment.status === "pending" &&
+                            payment.gatewayStatus === "initiated" && (
+                              <span className="text-xs text-slate-500">
+                                Awaiting bKash
+                              </span>
+                            )}
+                          {hisab.status === "open" &&
+                            payment.status === "pending" &&
+                            payment.gatewayStatus !== "initiated" && (
                               <span className="inline-flex gap-2">
                                 <button
                                   onClick={() =>

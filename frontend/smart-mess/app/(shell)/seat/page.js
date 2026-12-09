@@ -82,6 +82,28 @@ export default function MySeatPage() {
     }
   }
 
+  async function payWithBkash() {
+    if (!selectedDue) return;
+    setBusy(true);
+    setError("");
+    setNotice("");
+    try {
+      const checkout = await api("/gateways/bkash/checkout", {
+        method: "POST",
+        body: {
+          flow: "hostel_rent",
+          rentPaymentId: selectedDue.id,
+          amount: form.amount,
+          note: form.note,
+        },
+      });
+      window.location.assign(checkout.checkoutUrl);
+    } catch (err) {
+      setError(err.message);
+      setBusy(false);
+    }
+  }
+
   async function openReceipt(submissionId) {
     setError("");
     const receiptWindow = window.open("about:blank", "_blank");
@@ -196,6 +218,16 @@ export default function MySeatPage() {
                       {submission.txnRef && (
                         <p className="mt-1 text-xs">Reference: {submission.txnRef}</p>
                       )}
+                      {submission.gatewayStatus === "verified" && (
+                        <p className="mt-1 text-xs font-semibold text-teal-800">
+                          bKash verified · awaiting hostel manager confirmation
+                        </p>
+                      )}
+                      {submission.gatewayStatus === "initiated" && (
+                        <p className="mt-1 text-xs text-amber-800">
+                          bKash checkout is still processing.
+                        </p>
+                      )}
                       {submission.note && (
                         <p className="mt-1 text-xs">Note: {submission.note}</p>
                       )}
@@ -303,8 +335,20 @@ export default function MySeatPage() {
                       }
                     />
                   </label>
+                  {form.method === "bkash" && (
+                    <p className="text-xs text-slate-500 sm:col-span-2">
+                      Online bKash checkout does not use a manually uploaded receipt.
+                    </p>
+                  )}
+                  {form.method === "nagad" && (
+                    <p className="text-xs text-slate-500 sm:col-span-2">
+                      Nagad online checkout is deferred until its official
+                      integration documentation is available. Reference
+                      submissions remain supported.
+                    </p>
+                  )}
                   <label className="text-xs text-slate-600">
-                    Receipt (optional JPG, PNG or PDF; max 2 MB)
+                    Receipt (optional JPG, PNG or PDF; max 2 MB; manual submissions only)
                     <input
                       className={`${field} mt-1`}
                       type="file"
@@ -321,6 +365,16 @@ export default function MySeatPage() {
                     >
                       {busy ? "Submitting…" : "Submit for confirmation"}
                     </button>
+                    {form.method === "bkash" && (
+                      <button
+                        type="button"
+                        onClick={payWithBkash}
+                        disabled={busy}
+                        className="rounded-lg border border-pink-600 px-4 py-2 text-sm font-semibold text-pink-700 disabled:opacity-50"
+                      >
+                        {busy ? "Opening bKash…" : "Pay online"}
+                      </button>
+                    )}
                     <button
                       type="button"
                       onClick={() => setSelectedRentId(null)}

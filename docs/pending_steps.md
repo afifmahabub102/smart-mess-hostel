@@ -12,10 +12,10 @@
        6 Bazar, expenses & receipt upload               Completed        Riya
        7 Monthly হিসাব & payment record                 Completed        Ayshi
        8 Settlement                                     Completed        nowrin
-       9 Dispute & audit log                            Completed        Riya
+       9 Dispute & audit log                            Completed        nowrin
       10 Inventory & bazar planner                      Completed        Nowrin
       11 Members, notification & hostel module          Completed        Nowrin
-      12 Payment integration, PDF, PWA & release work   Pending          Afif
+      12 Payment integration, PDF, PWA & release work   In progress      nowrin
 
 **Step 7 implementation notes:**
 
@@ -97,6 +97,27 @@
   required before using rent submission or receipt endpoints.
 
 **Next planned step:** Step 12 --- Payment integration, PDF, PWA & release work.
+
+**Step 12 progress:**
+
+- The monthly hisab screen can be printed or saved as PDF from the browser.
+- The frontend has a web manifest, app icon, and service worker. Offline
+  navigation shows a generic offline page; authenticated pages and API
+  responses are not cached.
+- Manager dashboard and six-month analytics, member home, and role-aware
+  profile screens are now available in the sidebar.
+- bKash Tokenized Checkout v2 sandbox supports monthly hisab and hostel rent.
+  Provider-side completion is verified before a payment is marked verified;
+  the existing manager confirmation workflow remains in place.
+- Nagad online checkout is deferred by request until its official integration
+  contract is available. Existing Nagad transaction-reference submissions
+  remain supported.
+- Apply `005_gateway_checkouts.sql` after the applicable earlier migrations.
+  For a new database whose base schema already includes the Step 7 payment
+  column, do not reapply `003_monthly_hisab_payments.sql`; see
+  `docs/RELEASE.md` for the exact order.
+- Release checks and credential-backed bKash sandbox smoke tests remain
+  pending. See `docs/RELEASE.md`.
 
 ------------------------------------------------------------------------
 

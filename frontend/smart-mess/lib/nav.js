@@ -63,6 +63,7 @@ export const HOME = {
 };
 
 export function titleFor(slug) {
+  if (slug === "payment-result") return "Payment status";
   for (const items of Object.values(NAV)) {
     const found = items.find(([s]) => s === slug);
     if (found) return found[1];

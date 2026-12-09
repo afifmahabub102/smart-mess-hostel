@@ -71,8 +71,21 @@ export default function MonthlyHisabPage() {
     month < todayLocal().slice(0, 7);
   const currentHisab = hisab?.month === month ? hisab : null;
 
+  function printReport() {
+    const previousTitle = document.title;
+    document.title = `Smart-Mess-Monthly-Hisab-${month}`;
+    window.addEventListener(
+      "afterprint",
+      () => {
+        document.title = previousTitle;
+      },
+      { once: true },
+    );
+    window.print();
+  }
+
   return (
-    <div className="space-y-4">
+    <div className="hisab-report space-y-4">
       <section className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white p-4">
         <div>
           <h2 className="font-semibold">Monthly calculation</h2>
@@ -80,8 +93,9 @@ export default function MonthlyHisabPage() {
             Meal rate is shared monthly cost divided by meals. Purchase payers
             receive contribution credit.
           </p>
+          <p className="hidden text-sm font-medium print:block">{month}</p>
         </div>
-        <div className="flex gap-2">
+        <div className="flex gap-2 print:hidden">
           <input
             type="month"
             className={field}
@@ -96,6 +110,14 @@ export default function MonthlyHisabPage() {
               className="rounded-lg bg-teal-700 px-4 py-2 text-sm font-semibold text-white disabled:opacity-50"
             >
               {busy ? "Working…" : "Generate / refresh"}
+            </button>
+          )}
+          {currentHisab && (
+            <button
+              onClick={printReport}
+              className="rounded-lg border border-teal-700 px-4 py-2 text-sm font-semibold text-teal-800"
+            >
+              Print / Save PDF
             </button>
           )}
         </div>
@@ -194,7 +216,7 @@ export default function MonthlyHisabPage() {
                 <button
                   onClick={finalize}
                   disabled={busy || !canFinalize}
-                  className="rounded-lg border border-teal-700 px-4 py-2 text-sm font-semibold text-teal-800 disabled:opacity-40"
+                  className="rounded-lg border border-teal-700 px-4 py-2 text-sm font-semibold text-teal-800 disabled:opacity-40 print:hidden"
                 >
                   Finalize month
                 </button>
@@ -215,7 +237,7 @@ export default function MonthlyHisabPage() {
           {currentHisab.id && (
             <Link
               href={`/collect?month=${month}`}
-              className="inline-block text-sm font-semibold text-teal-800 underline"
+              className="inline-block text-sm font-semibold text-teal-800 underline print:hidden"
             >
               Open payment collection
             </Link>

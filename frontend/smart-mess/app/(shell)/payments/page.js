@@ -1,7 +1,8 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { api } from "../../../lib/api";
+import { getMess, subscribeAuth } from "../../../lib/auth";
 
 const todayLocal = () => new Date().toLocaleDateString("en-CA");
 const money = (amount) =>
@@ -18,6 +19,12 @@ export default function PaymentsPage() {
   const [error, setError] = useState("");
   const [message, setMessage] = useState("");
   const [refresh, setRefresh] = useState(0);
+  const role = useSyncExternalStore(
+    subscribeAuth,
+    () => getMess()?.role ?? "",
+    () => "",
+  );
+  const isMember = role === "member";
 
   useEffect(() => {
     let cancelled = false;
@@ -61,13 +68,35 @@ export default function PaymentsPage() {
     }
   }
 
+  async function payWithBkash() {
+    if (!hisab?.id) return;
+    setBusy(true);
+    setError("");
+    setMessage("");
+    try {
+      const checkout = await api("/gateways/bkash/checkout", {
+        method: "POST",
+        body: {
+          flow: "monthly_hisab",
+          hisabId: hisab.id,
+          amount: form.amount,
+        },
+      });
+      window.location.assign(checkout.checkoutUrl);
+    } catch (err) {
+      setError(err.message);
+      setBusy(false);
+    }
+  }
+
   return (
     <div className="space-y-4">
       <section className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white p-4">
         <div>
           <h2 className="font-semibold">Payments</h2>
           <p className="text-sm text-slate-500">
-            Submitted payments remain pending until the manager confirms them.
+            Manual submissions and gateway-verified payments remain pending
+            until the manager confirms them.
           </p>
         </div>
         <input
@@ -126,7 +155,19 @@ export default function PaymentsPage() {
                         <td>{money(payment.amount)}</td>
                         <td className="capitalize">{payment.method}</td>
                         <td>{payment.txnRef || "—"}</td>
-                        <td className="capitalize">{payment.status}</td>
+                        <td className="capitalize">
+                          {payment.status}
+                          {payment.gatewayStatus === "initiated" && (
+                            <span className="block text-xs normal-case text-amber-800">
+                              bKash checkout processing
+                            </span>
+                          )}
+                          {payment.gatewayStatus === "verified" && (
+                            <span className="block text-xs normal-case text-teal-800">
+                              bKash verified · awaiting manager confirmation
+                            </span>
+                          )}
+                        </td>
                       </tr>
                     ))
                   )}
@@ -189,6 +230,29 @@ export default function PaymentsPage() {
               >
                 {busy ? "Submitting…" : "Submit for confirmation"}
               </button>
+              {isMember && form.method === "bkash" && (
+                <div className="space-y-1">
+                  <button
+                    type="button"
+                    onClick={payWithBkash}
+                    disabled={busy}
+                    className="rounded-lg border border-pink-600 px-5 py-2.5 text-sm font-semibold text-pink-700 disabled:opacity-50"
+                  >
+                    {busy ? "Opening bKash…" : "Pay online with bKash sandbox"}
+                  </button>
+                  <p className="text-xs text-slate-500">
+                    bKash confirms the transaction; your manager still confirms
+                    it in the monthly hisab.
+                  </p>
+                </div>
+              )}
+              {isMember && form.method === "nagad" && (
+                <p className="text-xs text-slate-500">
+                  Nagad online checkout is deferred until its official
+                  integration documentation is available. You can still submit
+                  a Nagad transaction reference for manager review.
+                </p>
+              )}
             </form>
           ) : (
             <p className="text-sm text-slate-500">
