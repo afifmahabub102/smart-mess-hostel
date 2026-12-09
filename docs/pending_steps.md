@@ -13,7 +13,7 @@
        7 Monthly হিসাব & payment record                 Completed        Ayshi
        8 Settlement                                     Completed        nowrin
        9 Dispute & audit log                            Completed        Riya
-      10 Inventory & bazar planner                      Pending          Nowrin
+      10 Inventory & bazar planner                      Completed        Nowrin
       11 Members, notification & hostel module          Pending          Nowrin
       12 Payment integration, PDF, PWA & release work   Pending          Afif
 
@@ -58,7 +58,19 @@
 - Disputes and audit-log APIs require an active tenant membership and enforce
   member/manager access server-side.
 
-**Next planned step:** Step 10 --- Inventory & bazar planner.
+**Step 10 implementation notes:**
+
+- Managers can create and edit tenant inventory items, set low-stock alert
+  thresholds, and record signed stock adjustments with a reason. Stock cannot
+  be reduced below zero; stock changes and inventory actions are audit logged.
+- Inventory shows current quantities, low-stock indicators, and recent stock
+  history. No database migration is needed; the existing inventory tables are
+  used.
+- Managers can view a month-to-date bazar forecast with recorded costs and
+  meals, projected month-end totals, and an estimated meal rate. The estimate
+  extrapolates observed daily averages and is labeled as a planning estimate.
+
+**Next planned step:** Step 11 --- Members, notification & hostel module.
 
 ------------------------------------------------------------------------
 
