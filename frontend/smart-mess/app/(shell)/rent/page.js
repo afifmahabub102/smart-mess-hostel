@@ -247,6 +247,18 @@ export default function RentPage() {
                               Reference: {submission.txnRef}
                             </p>
                           )}
+                          {submission.gatewayStatus === "verified" && (
+                            <p className="text-sm font-semibold text-teal-800">
+                              bKash transaction verified; manager confirmation is still required.
+                              Refund through the bKash merchant portal before rejecting.
+                            </p>
+                          )}
+                          {submission.gatewayStatus === "initiated" && (
+                            <p className="text-sm text-amber-800">
+                              bKash checkout is pending. Wait for its callback
+                              before reviewing this submission.
+                            </p>
+                          )}
                           {submission.note && (
                             <p className="text-sm">Note: {submission.note}</p>
                           )}
@@ -272,7 +284,8 @@ export default function RentPage() {
                                 </span>
                               )}
                             </div>
-                            {submission.status === "pending" && (
+                            {submission.status === "pending" &&
+                              submission.gatewayStatus !== "initiated" && (
                               <div className="flex flex-wrap gap-2">
                                 <input
                                   className={`${field} min-w-48`}

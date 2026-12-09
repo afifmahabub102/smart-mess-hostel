@@ -142,10 +142,11 @@ async function getRentSubmissions(
             p.note, p.status, p.submitted_by AS submittedBy,
             submitter.name AS submittedByName,
             p.reviewed_by AS reviewedBy, reviewer.name AS reviewedByName,
-            p.review_note AS reviewNote,
+            p.review_note AS reviewNote, gc.status AS gatewayStatus,
             DATE_FORMAT(p.created_at, '%Y-%m-%d %H:%i:%s') AS createdAt,
             DATE_FORMAT(p.reviewed_at, '%Y-%m-%d %H:%i:%s') AS reviewedAt
      FROM rent_payment_submissions p
+     LEFT JOIN gateway_checkouts gc ON gc.rent_submission_id = p.id
      JOIN rent_payments rp ON rp.id = p.rent_payment_id
      JOIN seats s ON s.id = rp.seat_id
      JOIN rooms r ON r.id = s.room_id

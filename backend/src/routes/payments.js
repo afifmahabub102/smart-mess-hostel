@@ -46,9 +46,11 @@ router.get("/", async (req, res) => {
   const [rows] = await pool.query(
     `SELECT p.id, p.user_id AS userId, u.name, p.hisab_id AS hisabId,
             p.amount, p.method, p.status, p.txn_ref AS txnRef,
+            gc.status AS gatewayStatus,
             DATE_FORMAT(p.created_at, '%Y-%m-%d %H:%i:%s') AS createdAt
      FROM payments p
      JOIN users u ON u.id = p.user_id
+     LEFT JOIN gateway_checkouts gc ON gc.payment_id = p.id
      WHERE p.tenant_id = ? AND p.hisab_id = ?${memberFilter}
      ORDER BY p.created_at DESC, p.id DESC`,
     values,
@@ -120,12 +122,29 @@ router.post("/", async (req, res) => {
     }
 
     const [members] = await conn.query(
-      "SELECT user_id FROM hisab_members WHERE hisab_id = ? AND user_id = ?",
+      `SELECT user_id AS userId, balance FROM hisab_members
+       WHERE hisab_id = ? AND user_id = ? FOR UPDATE`,
       [hisabId, userId],
     );
     if (!members.length) {
       const error = new Error("This user is not included in the monthly hisab");
       error.status = 400;
+      throw error;
+    }
+    const [[{ pendingAmount }]] = await conn.query(
+      `SELECT COALESCE(SUM(amount), 0) AS pendingAmount
+       FROM payments
+       WHERE hisab_id = ? AND user_id = ? AND status = 'pending'`,
+      [hisabId, userId],
+    );
+    if (
+      Math.round(amount * 100) + Math.round(Number(pendingAmount) * 100) >
+      Math.max(0, Math.round(Number(members[0].balance) * 100))
+    ) {
+      const error = new Error(
+        "Payment and pending submissions cannot exceed the member's current amount due",
+      );
+      error.status = 409;
       throw error;
     }
 
@@ -193,9 +212,11 @@ router.patch(
       await conn.beginTransaction();
       const [rows] = await conn.query(
         `SELECT p.id, p.hisab_id AS hisabId, p.user_id AS userId,
-                p.amount, p.status, h.status AS hisabStatus
+                p.amount, p.status, h.status AS hisabStatus,
+                gc.status AS gatewayStatus
          FROM payments p
          JOIN monthly_hisab h ON h.id = p.hisab_id
+         LEFT JOIN gateway_checkouts gc ON gc.payment_id = p.id
          WHERE p.id = ? AND p.tenant_id = ? FOR UPDATE`,
         [id, req.user.tenantId],
       );
@@ -210,8 +231,39 @@ router.patch(
         error.status = 409;
         throw error;
       }
+      if (payment.gatewayStatus === "initiated") {
+        const error = new Error(
+          "Wait for bKash to complete or expire this checkout before reviewing it",
+        );
+        error.status = 409;
+        throw error;
+      }
       if (payment.hisabStatus !== "open") {
         const error = new Error("Payments are locked for this finalized hisab");
+        error.status = 409;
+        throw error;
+      }
+      const [[member]] = await conn.query(
+        `SELECT balance FROM hisab_members
+         WHERE hisab_id = ? AND user_id = ? FOR UPDATE`,
+        [payment.hisabId, payment.userId],
+      );
+      const [[{ pendingAmount }]] = await conn.query(
+        `SELECT COALESCE(SUM(amount), 0) AS pendingAmount
+         FROM payments
+         WHERE hisab_id = ? AND user_id = ?
+           AND status = 'pending' AND id != ?`,
+        [payment.hisabId, payment.userId, id],
+      );
+      if (
+        status === "confirmed" &&
+        Math.round(Number(payment.amount) * 100) +
+          Math.round(Number(pendingAmount) * 100) >
+          Math.max(0, Math.round(Number(member?.balance ?? 0) * 100))
+      ) {
+        const error = new Error(
+          "Confirming this payment would exceed the member's due after other pending submissions",
+        );
         error.status = 409;
         throw error;
       }

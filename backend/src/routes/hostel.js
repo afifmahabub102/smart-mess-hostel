@@ -621,8 +621,10 @@ router.patch("/rent/submissions/:id", async (req, res) => {
     );
     const rent = payments[0];
     const [submissions] = await conn.query(
-      `SELECT id, amount, status FROM rent_payment_submissions
-       WHERE rent_payment_id = ? ORDER BY id FOR UPDATE`,
+      `SELECT p.id, p.amount, p.status, gc.status AS gatewayStatus
+       FROM rent_payment_submissions p
+       LEFT JOIN gateway_checkouts gc ON gc.rent_submission_id = p.id
+       WHERE p.rent_payment_id = ? ORDER BY p.id FOR UPDATE`,
       [rentPaymentId],
     );
     const submission = submissions.find((row) => Number(row.id) === id);
@@ -633,6 +635,13 @@ router.patch("/rent/submissions/:id", async (req, res) => {
     }
     if (submission.status !== "pending") {
       const error = new Error("Only pending submissions can be reviewed");
+      error.status = 409;
+      throw error;
+    }
+    if (submission.gatewayStatus === "initiated") {
+      const error = new Error(
+        "Wait for bKash to complete or expire this checkout before reviewing it",
+      );
       error.status = 409;
       throw error;
     }

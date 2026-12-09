@@ -44,7 +44,7 @@ export default function Shell({ children }) {
 
   return (
     <div className="flex min-h-screen bg-slate-100 text-slate-900">
-      <aside className="sticky top-0 flex h-screen w-60 shrink-0 flex-col border-r border-slate-200 bg-white p-4">
+      <aside className="sticky top-0 flex h-screen w-60 shrink-0 flex-col border-r border-slate-200 bg-white p-4 print:hidden">
         <div className="px-2 text-lg font-bold text-teal-700">Smart Mess</div>
         <div className="px-2 pb-3 text-xs uppercase tracking-wide text-slate-500">
           {ROLE_LABEL[role]}
@@ -88,7 +88,7 @@ export default function Shell({ children }) {
       </aside>
 
       <div className="flex min-w-0 flex-1 flex-col">
-        <header className="flex h-16 items-center justify-between border-b border-slate-200 bg-white px-6">
+        <header className="flex h-16 items-center justify-between border-b border-slate-200 bg-white px-6 print:hidden">
           <h1 className="text-xl font-bold">{title}</h1>
           <div className="flex items-center gap-3">
             <input
@@ -100,7 +100,7 @@ export default function Shell({ children }) {
             </span>
           </div>
         </header>
-        <main className="p-6">{children}</main>
+        <main className="p-6 print:p-0">{children}</main>
       </div>
     </div>
   );
