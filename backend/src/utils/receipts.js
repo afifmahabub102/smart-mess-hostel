@@ -62,4 +62,14 @@ async function saveReceipt(conn, { tenantId, userId, file }) {
   return r.insertId;
 }
 
-module.exports = { receiptUpload, saveReceipt };
+function sendReceipt(res, receipt) {
+  res.set({
+    "Content-Type": receipt.mime_type,
+    "Content-Disposition": "inline",
+    "X-Content-Type-Options": "nosniff",
+    "Cache-Control": "private, max-age=3600",
+  });
+  res.send(receipt.data);
+}
+
+module.exports = { receiptUpload, saveReceipt, sendReceipt };

@@ -14,7 +14,7 @@
        8 Settlement                                     Completed        nowrin
        9 Dispute & audit log                            Completed        Riya
       10 Inventory & bazar planner                      Completed        Nowrin
-      11 Members, notification & hostel module          Pending          Nowrin
+      11 Members, notification & hostel module          Completed        Nowrin
       12 Payment integration, PDF, PWA & release work   Pending          Afif
 
 **Step 7 implementation notes:**
@@ -70,7 +70,33 @@
   meals, projected month-end totals, and an estimated meal rate. The estimate
   extrapolates observed daily averages and is labeled as a planning estimate.
 
-**Next planned step:** Step 11 --- Members, notification & hostel module.
+**Step 11 implementation notes:**
+
+- Managers can review active, pending, and removed members; approve or decline
+  join requests; and remove or restore member accounts. Membership changes are
+  audit logged, and removal frees an assigned hostel seat while preserving rent
+  history. Restoring a removed member starts a new joined-at period; the schema
+  does not retain complete membership-period history.
+- Members and managers have a tenant-scoped notification inbox with unread and
+  read actions. Join requests, membership decisions, seat assignment/rent
+  changes, and rent due/payment changes create notifications. Applicants can
+  read join decision notifications from the mess-selection screen.
+- Hostel managers can manage rooms and seats, assign active members, set
+  monthly rent, and generate idempotent monthly dues. Members submit full or
+  partial rent payments with a method, transaction reference, optional note,
+  and optional receipt; hostel managers confirm or reject each submission.
+  Confirmed and pending amounts determine each rent balance, while existing
+  rent rows already marked paid remain preserved as legacy records.
+- All active hostel members can view a read-only monthly rent ledger with billed,
+  confirmed, pending, and outstanding amounts and the latest confirmer. Payment
+  references and receipts are limited to the submitting member and hostel
+  manager. Rent submission/review actions are audit logged and notify the
+  relevant members or managers.
+- Apply `backend/db/migrations/004_hostel_rent_submissions.sql` once, after
+  `003_monthly_hisab_payments.sql` and the receipt migration. The migration is
+  required before using rent submission or receipt endpoints.
+
+**Next planned step:** Step 12 --- Payment integration, PDF, PWA & release work.
 
 ------------------------------------------------------------------------
 
