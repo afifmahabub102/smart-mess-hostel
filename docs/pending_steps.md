@@ -12,7 +12,7 @@
        6 Bazar, expenses & receipt upload               Completed        Riya
        7 Monthly হিসাব & payment record                 Completed        Ayshi
        8 Settlement                                     Completed        nowrin
-       9 Dispute & audit log                            Pending          Riya
+       9 Dispute & audit log                            Completed        Riya
       10 Inventory & bazar planner                      Pending          Nowrin
       11 Members, notification & hostel module          Pending          Nowrin
       12 Payment integration, PDF, PWA & release work   Pending          Afif
@@ -48,7 +48,17 @@
 - The settlement screen is available from member and manager navigation.
   Settlement generation is idempotent when transfer rows already exist.
 
-**Next planned step:** Step 9 --- Dispute & audit log.
+**Step 9 implementation notes:**
+
+- Members can submit meal disputes and review their own dispute history.
+  Managers can review all tenant disputes, approve or reject pending items,
+  and leave a reply.
+- Dispute creation and resolution are audit logged. Managers can browse
+  tenant-scoped audit events with entity filtering and pagination.
+- Disputes and audit-log APIs require an active tenant membership and enforce
+  member/manager access server-side.
+
+**Next planned step:** Step 10 --- Inventory & bazar planner.
 
 ------------------------------------------------------------------------
 
