@@ -11,6 +11,8 @@ router.use('/expenses', require('./expenses'));
 router.use("/monthly-hisab", require("./monthly-hisab"));
 router.use("/payments", require("./payments"));
 router.use("/settlements", require("./settlements"));
+router.use("/disputes", require("./disputes"));
+router.use("/audit-logs", require("./audit-logs"));
 
 
 module.exports = router;

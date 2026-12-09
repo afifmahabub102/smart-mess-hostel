@@ -14,11 +14,11 @@ const {
   cutoffFor,
   isLocked,
 } = require("../utils/time");
+const { DEFAULT_MEALS } = require("../utils/meal-values");
 
 const router = express.Router();
 router.use(authenticate, requireTenant, requireRole("member", "manager"));
 
-const DEFAULT_MEALS = { breakfast: false, lunch: true, dinner: true };
 const KEYS = ["breakfast", "lunch", "dinner"];
 
 // Amar meal (range). Row na thakle default dekhay.
